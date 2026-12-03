@@ -193,8 +193,9 @@ def test_ciudad_usa_sus_precios_y_el_nacional_cuando_no_hay(rubros, nacional, po
     # Pachuca ya no cotiza gas natural, y la gasolina tiene precio casi único: nacional.
     assert resultado.fuente["146"] == "nacional"
     assert resultado.fuente["214"] == "nacional"
+    ultimo = resultado.ultimo
     assert resultado.inflacion_ciudad(12) == pytest.approx(
-        (pachuca["general"][Periodo(2026, 9)] / pachuca["general"][Periodo(2025, 9)] - 1) * 100
+        (pachuca["general"][ultimo] / pachuca["general"][ultimo.anterior(12)] - 1) * 100
     )
 
 

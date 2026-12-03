@@ -7,6 +7,8 @@ los índices de los 292 genéricos del INPC re-ponderados con su propio gasto.
 Sirve para conocer tu costo de vida real y como benchmark de tus inversiones
 (rendimiento real contra *tu* inflación, no contra la de un hogar promedio).
 
+**Pruébalo en [formamx.com/bolsimetro/calcula](https://formamx.com/bolsimetro/calcula/)**: unas 25 preguntas y tienes tu cifra.
+
 > Estado: fase 1 en curso. Ya están los datos nacionales y de las 55 ciudades, validados contra el INPC publicado,
 > y la UDI y los Cetes de Banxico, validados contra el INPC.
 > Ya calcula tu inflación personal en la web, con Claude o desde la línea de comandos.
@@ -30,9 +32,9 @@ con los tuyos, da tu inflación.
 
 ## Calcula tu inflación
 
-**En la web:** abre [`web/index.html`](web/index.html) en tu navegador (o la página publicada en
-GitHub Pages). Contestas unas 25 preguntas con rangos y te da tu inflación de los últimos 12
-meses. Todo se calcula en tu navegador; tus respuestas no se envían a ningún lado.
+**En la web:** entra a [formamx.com/bolsimetro/calcula](https://formamx.com/bolsimetro/calcula/)
+(o abre [`web/index.html`](web/index.html) en tu navegador). Contestas unas 25 preguntas con
+rangos y te da tu inflación de los últimos 12 meses. Todo se calcula en tu navegador; tus respuestas no se envían a ningún lado.
 
 **Con Claude:** la entrevista conversada: en Claude Code, dentro de este repo, pide "hazme la
 entrevista" (skill [`entrevista`](.claude/skills/entrevista/SKILL.md)). Claude te hace las
@@ -41,7 +43,8 @@ lenguaje común (renta, súper, luz, gasolina, colegiaturas…), arma tu presupu
 cifra: tu inflación de los últimos 12 meses**, qué la subió y si tus ahorros en Cetes le
 ganaron. Tus respuestas se guardan en `presupuestos/`, que git ignora: no salen de tu máquina.
 
-También se puede a mano:
+También se puede desde la línea de comandos. El paquete de Python conserva el nombre anterior
+del proyecto, `bolsillometro`:
 
 ```
 pip install -e .
@@ -70,8 +73,8 @@ python -m bolsillometro actualizar-banxico    # UDI y Cetes; valida la UDI contr
 pytest                               # pruebas, incluida la reconstrucción con los datos reales
 ```
 
-Resultado actual de `verificar`: 26 meses (ago-2024 a sep-2026) y 53 quincenas (1Q ago-2024 a
-1Q oct-2026) reconstruidos con error máximo de 0.001.
+`verificar` reconstruye cada mes y cada quincena desde agosto de 2024 (la canasta vigente) con
+error máximo de 0.001.
 
 Los datos viven en [`data/`](data/LEEME.md) como CSV versionados (una fila por periodo, una columna
 por genérico). El workflow [`actualizar-datos.yml`](.github/workflows/actualizar-datos.yml) corre en
@@ -91,7 +94,7 @@ los días de publicación del INPC y hace commit solo cuando hay datos nuevos.
 | `cuestionario.py` | Del cuestionario estandarizado (`catalogos/cuestionario.toml`) a un presupuesto: frecuencias, condiciones y reparto oficial entre rubros. |
 | `reporte.py` | El reporte en lenguaje claro: una cifra, qué la movió y si los Cetes le ganaron; `--detalle` para el resto. |
 | `web.py` | Exporta lo que necesita la web (`web/datos/`): los últimos 15 meses de precios, rubros, cuestionario y Cetes. |
-| `web/` | La web estática: la misma entrevista y el mismo cálculo en JavaScript (`calculo.js`), probado contra Python. |
+| `web/` | La web estática ([publicada aquí](https://formamx.com/bolsimetro/calcula/)): la misma entrevista y el mismo cálculo en JavaScript (`calculo.js`), probado contra Python. |
 
 ## Documentos
 

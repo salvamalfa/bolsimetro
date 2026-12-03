@@ -1,0 +1,3 @@
+# Los datos se comparan byte por byte con lo que genera el pipeline: siempre con fin de línea LF.
+data/** text eol=lf
+web/datos/** text eol=lf
