@@ -101,7 +101,7 @@ def exportar(directorio: Path, salida: Path) -> list[Path]:
     carpeta = salida / DIRECTORIO_DATOS
     (carpeta / DIRECTORIO_CIUDADES).mkdir(parents=True, exist_ok=True)
     escritos = [carpeta / ARCHIVO_BASE]
-    escritos[0].write_text(_js("window.BOLSILLOMETRO_BASE", datos), encoding="utf-8")
+    escritos[0].write_text(_js("window.BOLSILLOMETRO_BASE", datos), encoding="utf-8", newline="\n")
     if datos["ciudades"]:
         todas = ciudades.cargar(directorio)
         for entrada in datos["ciudades"]:
@@ -115,6 +115,7 @@ def exportar(directorio: Path, salida: Path) -> list[Path]:
                 "window.BOLSILLOMETRO_CIUDADES=window.BOLSILLOMETRO_CIUDADES||{};\n"
                 + _js(f"window.BOLSILLOMETRO_CIUDADES[{json.dumps(clave)}]", contenido),
                 encoding="utf-8",
+                newline="\n",
             )
             escritos.append(ruta)
     return escritos

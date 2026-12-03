@@ -8,15 +8,21 @@ de datos (`datos: INPC hasta …`) no se anotan aquí; están en el historial de
 
 ### Fase 1: MVP (en curso)
 
+- **Actualización de ciudades destrabada** (#17): una prueba esperaba que el último mes por
+  ciudad fuera septiembre de 2026 y, desde que el INEGI publicó octubre, detenía la
+  actualización automática. Ahora compara contra el último mes que haya. Todas las pruebas
+  pasan también en Windows: los datos se escriben siempre con fin de línea LF. Fuera el
+  workflow de GitHub Pages: la web vive en formamx.com.
 - **La web** (#11): `web/index.html` hace la misma entrevista con botones de rango, una pregunta
   por pantalla, y muestra una sola cifra, lo que la subió y si los Cetes le ganaron. Calcula en
   el navegador con `web/calculo.js`, que da lo mismo que Python (±1e-9) en cinco perfiles; los
   datos (`web/datos/`, ~2 MB, una ciudad por archivo) los exporta `bolsillometro web` y el
-  workflow los regenera con cada actualización. Workflow para publicar en GitHub Pages.
+  workflow los regenera con cada actualización. Se publica en
+  [formamx.com/bolsimetro/calcula](https://formamx.com/bolsimetro/calcula/).
 - **Ajustes tras la primera entrevista** (#10): las preguntas de opción por rango funcionaron
   bien, así que el cuestionario ahora trae `[escalas]` estándar (a lo más 4 opciones, con un
-  valor representativo cada una) y las respuestas pueden ser el texto de la opción. El reporte dice "la Ciudad de México" en
-  vez del nombre del INEGI.
+  valor representativo cada una) y las respuestas pueden ser el texto de la opción. El reporte
+  dice "la Ciudad de México" en vez del nombre del INEGI.
 - **Entrevista y reporte de una cifra** (#9): cuestionario estandarizado de 33 preguntas en
   lenguaje común (`catalogos/cuestionario.toml`), `bolsillometro entrevista respuestas.json` y
   el skill `entrevista` para que Claude haga las preguntas y arme el presupuesto. El reporte

@@ -115,7 +115,7 @@ def leer_catalogo(ruta: Path) -> list[EntradaCatalogo]:
 def escribir_metadatos(ruta: Path, metadatos: Mapping) -> None:
     ruta.parent.mkdir(parents=True, exist_ok=True)
     texto = json.dumps(metadatos, ensure_ascii=False, indent=2, sort_keys=True)
-    ruta.write_text(texto + "\n", encoding="utf-8")
+    ruta.write_text(texto + "\n", encoding="utf-8", newline="\n")
 
 
 def leer_metadatos(ruta: Path) -> dict:
