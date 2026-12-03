@@ -22,8 +22,7 @@ reconstrucción del INPC nacional y la validación de las ciudades.
 ## Convenciones
 
 - **Idioma:** identificadores, docstrings, comentarios, commits y documentos en español.
-- **Dependencias:** solo `requests` y `openpyxl`. Una nueva necesita una entrada en
-  [`docs/decisiones.md`](docs/decisiones.md).
+- **Dependencias:** solo `requests` y `openpyxl`. Una nueva tiene que justificarse en su PR.
 - **Datos de personas:** los presupuestos y respuestas van en `presupuestos/`, que git ignora.
   Nunca se suben ni se pegan en un PR o issue.
 - **Datos:** `data/` no se edita a mano. Se regenera con `bolsillometro actualizar` y
@@ -34,19 +33,14 @@ reconstrucción del INPC nacional y la validación de las ciudades.
 - **Commits y PRs:** un PR por paso, fusionado con squash. El título empieza con su área:
   `fase 1: …`, `docs: …` o `datos: …` (este último lo usa solo el workflow).
 
-## Pendientes, decisiones y cambios
+## Registro de cambios
 
-- [`pendientes/`](pendientes/README.md) solo tiene lo que sigue abierto.
-- El PR que cierra un pendiente lo borra de ahí y lo pasa a su destino:
-  - Un paso hecho va a [`CHANGELOG.md`](CHANGELOG.md).
-  - Una decisión va a [`docs/decisiones.md`](docs/decisiones.md).
-  - Una convención va a este archivo.
+- Cada PR que agrega o cambia algo para quien usa el Bolsímetro lo anota en
+  [`CHANGELOG.md`](CHANGELOG.md), con su número.
 
 ## Dónde está qué
 
-- **El INEGI:** endpoints, ids de estructura y receta de reconstrucción en
-  [`docs/notas/01-datos-inegi-metodologia.md`](docs/notas/01-datos-inegi-metodologia.md) y
-  `src/bolsillometro/inegi.py`.
+- **El INEGI:** endpoints e ids de estructura en `src/bolsillometro/inegi.py`; la receta de
+  reconstrucción, en `src/bolsillometro/reconstruccion.py`.
 - **Los datos:** formato y validaciones en [`data/LEEME.md`](data/LEEME.md).
-- **Las fórmulas:** en [`docs/00-investigacion-inicial.md`](docs/00-investigacion-inicial.md)
-  y `src/bolsillometro/indices.py`.
+- **Las fórmulas:** en `src/bolsillometro/indices.py`.

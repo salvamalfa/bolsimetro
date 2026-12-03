@@ -9,7 +9,7 @@ Sirve para conocer tu costo de vida real y como benchmark de tus inversiones
 
 > Estado: fase 1 en curso. Ya están los datos nacionales y de las 55 ciudades, validados contra el INPC publicado,
 > y la UDI y los Cetes de Banxico, validados contra el INPC.
-> Ya calcula tu inflación personal en la web, con Claude o desde la línea de comandos; lo que sigue está en [`pendientes/`](pendientes/README.md).
+> Ya calcula tu inflación personal en la web, con Claude o desde la línea de comandos.
 
 ## La idea en una fórmula
 
@@ -95,19 +95,9 @@ los días de publicación del INPC y hace commit solo cuando hay datos nuevos.
 
 ## Documentos
 
-- [`pendientes/`](pendientes/README.md): lo que sigue abierto, incluidos los pasos que faltan de la fase 1.
-- [`CHANGELOG.md`](CHANGELOG.md): lo que ya está hecho, por fase y PR.
-- [`docs/decisiones.md`](docs/decisiones.md): las decisiones de diseño ya tomadas y su motivo.
+- [`CHANGELOG.md`](CHANGELOG.md): lo que ya está hecho, por fase.
 - [`CONTRIBUTING.md`](CONTRIBUTING.md): cómo preparar el entorno, qué correr antes de cada push y las convenciones.
-- [`docs/00-investigacion-inicial.md`](docs/00-investigacion-inicial.md): reporte con la viabilidad, las fórmulas para
-  re-ponderar genéricos, la arquitectura local-first, la hoja de ruta (MVP → plugin para Claude/ChatGPT → capa de pago
-  opcional), los precedentes en México y el mundo, las ideas de nombre, el modelo de negocio y las líneas regulatorias.
-- [`docs/notas/`](docs/notas/): notas de investigación con fuentes (algunas en inglés):
-  - [`01-datos-inegi-metodologia.md`](docs/notas/01-datos-inegi-metodologia.md): qué publica el INEGI, cómo descargarlo sin token y cómo se reconstruye el INPC.
-  - [`02-datos-gasto-y-arquitectura-ia.md`](docs/notas/02-datos-gasto-y-arquitectura-ia.md): open finance en México, agregadores, CFDI, clasificación de movimientos y MCP.
-  - [`03-precedentes-oficiales-y-academicos.md`](docs/notas/03-precedentes-oficiales-y-academicos.md): calculadoras de oficinas de estadística y evidencia académica.
-  - [`04-precedentes-privados-y-open-source.md`](docs/notas/04-precedentes-privados-y-open-source.md): fintechs, índices alternativos y repos en GitHub.
-  - [`05-negocio-regulacion-nombres.md`](docs/notas/05-negocio-regulacion-nombres.md): monetización, regulación en México, difusión y nombres.
+- [`data/LEEME.md`](data/LEEME.md): formato de los datos y cómo se validan.
 
 ## Licencia
 

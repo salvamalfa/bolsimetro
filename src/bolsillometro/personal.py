@@ -2,7 +2,7 @@
 
 El presupuesto (TOML) dice cuánto gastas al mes en cada rubro de lenguaje común (súper, renta,
 gasolina…). Cada rubro se reparte entre sus genéricos con los ponderadores oficiales llevados al
-mes de tu gasto (nivel B del reporte: **imputado**), y con esos pesos se calcula tu índice:
+mes de tu gasto (gasto **imputado**), y con esos pesos se calcula tu índice:
 
 ``P(t) = 100 · Σ_k s_k · I_k(t) / I_k(e)``, con ``e`` el mes de tu gasto (``P(e) = 100``).
 

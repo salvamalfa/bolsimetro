@@ -1,6 +1,6 @@
 """Motor de índices: Laspeyres/Lowe con ponderadores propios.
 
-Notación (la misma del reporte en ``docs/00-investigacion-inicial.md``):
+Notación:
 
 - ``I_k(t)``: índice publicado del genérico ``k`` en el periodo ``t``.
 - ``I_k(b)``: su valor en el periodo base ``b`` del índice que se construye.
@@ -9,8 +9,7 @@ Notación (la misma del reporte en ``docs/00-investigacion-inicial.md``):
 El índice agregado es ``P(t) = f · 100 · Σ_k s_k · I_k(t) / I_k(b)``, donde ``f`` es un
 factor de encadenamiento (1 para un índice propio; el INPC de la 2Q jul-2024 / 100 para
 reproducir el INPC publicado). Cuando cambian los pesos, ``encadenar`` une los tramos en el
-periodo de traslape (fórmula 5 del reporte) y ``rendimiento_real`` compara una inversión
-contra la inflación (fórmula 7).
+periodo de traslape y ``rendimiento_real`` compara una inversión contra la inflación.
 """
 
 from __future__ import annotations
