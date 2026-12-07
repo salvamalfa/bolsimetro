@@ -2,16 +2,40 @@
 
 **Tu inflación personal con datos del INPC (Fuente: INEGI).**
 
-Proyecto open source para que cualquier persona en México calcule **su propia inflación**:
-los índices de los 292 genéricos del INPC re-ponderados con su propio gasto.
-Sirve para conocer tu costo de vida real y como benchmark de tus inversiones
-(rendimiento real contra *tu* inflación, no contra la de un hogar promedio).
+Proyecto open source para que cualquier mexicano y mexicana pueda calcular **su propia inflación**
+y ser más consciente de sus finanzas personales. Tomamos los índices de los 292 genéricos del INPC
+y los re-ponderamos con tu propio gasto. Sirve para conocer tu costo de vida real y como benchmark
+de tus inversiones (rendimiento real contra *tu* inflación, no contra la de un hogar promedio).
 
 **Pruébalo en [formamx.com/bolsimetro/calcula](https://formamx.com/bolsimetro/calcula/)**: unas 25 preguntas y tienes tu cifra.
 
 > Estado: fase 1 en curso. Ya están los datos nacionales y de las 55 ciudades, validados contra el INPC publicado,
 > y la UDI y los Cetes de Banxico, validados contra el INPC.
 > Ya calcula tu inflación personal en la web, con Claude o desde la línea de comandos.
+
+## Hacia dónde vamos: tu inflación exacta, con tus datos
+
+Hoy el Bolsímetro te pregunta cuánto gastas y tú contestas con rangos. Es una buena aproximación,
+pero depende de tu memoria.
+
+Queremos que no tengas que adivinar. Cuando en México puedas conectar tus cuentas bancarias, con tu
+permiso, a ChatGPT, a Claude o al LLM de tu confianza, ese asistente podrá usar el Bolsímetro (los
+datos, el cuestionario y el cálculo, todo abierto en este repo) para contestarte una pregunta simple:
+*¿cuál es mi inflación, con lo que de verdad gasté?*
+
+Para eso hace falta Open Finance. La [Ley Fintech](https://www.diputados.gob.mx/LeyesBiblio/pdf/LRITF.pdf)
+lo pide desde 2018 en su artículo 76: que los bancos compartan datos por APIs estandarizadas. Los datos
+abiertos y los agregados ya tienen reglas, pero los transaccionales, que son tus movimientos con tu
+consentimiento, siguen sin reglamentarse (a diciembre de 2026). En Estados Unidos ya puedes conectar tus
+cuentas a ChatGPT por medio de agregadores como Plaid; en México todavía no.
+
+Mientras llega, el Bolsímetro ya está listo: el cálculo es abierto, corre en tu máquina y la
+entrevista con Claude funciona hoy. Cuando existan esas conexiones, lo único que cambia es de dónde
+salen tus números.
+
+¿Por qué nos importa? Porque cada pago digital deja un dato que puedes usar a tu favor. Entre más
+pagos digitales, más exacta tu inflación, y entre más clara tu inflación, mejores decisiones con tu
+dinero. Queremos que la digitalización de los pagos en México sirva primero a quien paga.
 
 ## La idea en una fórmula
 
