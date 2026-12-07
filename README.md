@@ -26,8 +26,12 @@ datos, el cuestionario y el cálculo, todo abierto en este repo) para contestart
 Para eso hace falta Open Finance. La [Ley Fintech](https://www.diputados.gob.mx/LeyesBiblio/pdf/LRITF.pdf)
 lo pide desde 2018 en su artículo 76: que los bancos compartan datos por APIs estandarizadas. Los datos
 abiertos y los agregados ya tienen reglas, pero los transaccionales, que son tus movimientos con tu
-consentimiento, siguen sin reglamentarse (a diciembre de 2026). En Estados Unidos ya puedes conectar tus
-cuentas a ChatGPT por medio de agregadores como Plaid; en México todavía no.
+consentimiento, siguen sin reglamentarse (a diciembre de 2026).
+
+En Estados Unidos esto ya se puede hacer: gracias a [Plaid](https://plaid.com), que conecta miles de
+bancos, la función de finanzas de ChatGPT ya te deja ligar tus cuentas y preguntarle por tus gastos. En
+México todavía no está disponible. No nos quedamos esperando: estamos al pendiente de los cambios en el
+sistema financiero mexicano que lo hagan posible, y el Bolsímetro va a estar listo para cuando pase.
 
 Mientras llega, el Bolsímetro ya está listo: el cálculo es abierto, corre en tu máquina y la
 entrevista con Claude funciona hoy. Cuando existan esas conexiones, lo único que cambia es de dónde
