@@ -13,13 +13,13 @@
   "reconstruccion": {
     "mensual": {
       "error_maximo": 0.001,
-      "periodos": 27
+      "periodos": 28
     },
     "quincenal": {
       "error_maximo": 0.001,
-      "periodos": 55
+      "periodos": 56
     }
   },
-  "ultimo_mensual": "2026-10",
-  "ultimo_quincenal": "2026-11-1Q"
+  "ultimo_mensual": "2026-11",
+  "ultimo_quincenal": "2026-11-2Q"
 }
