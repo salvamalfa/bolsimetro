@@ -11,7 +11,7 @@
   "fuente": "INEGI, Índice Nacional de Precios al Consumidor (INPC), por ciudad",
   "plausibilidad": {
     "base": "2024-08",
-    "comparaciones": 825,
+    "comparaciones": 880,
     "diferencia_maxima_pp": 1.115,
     "peor": "villahermosa 2026-06",
     "tolerancia_pp": 2.0
@@ -250,5 +250,5 @@
       "226"
     ]
   },
-  "ultimo_mensual": "2026-10"
+  "ultimo_mensual": "2026-11"
 }
